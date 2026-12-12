@@ -22,7 +22,7 @@ This application serves as a proxy for HLS streams, Images and enabling secure a
 - Open a browser tab at http://localhost:8787/ to see your worker in action
 - Run `wrangler deploy` to publish your worker
 
-### Proxy Endpoint
+### Proxy Endpoint.
 
 - `/proxy` - for HLS
 - `/cors` - for Images/Web pages
